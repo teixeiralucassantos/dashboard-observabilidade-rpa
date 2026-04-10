@@ -1,0 +1,2 @@
+run_id,data_execucao,duracao_segundos,status_execucao,qtd_registros,qtd_erros
+1,2026-01-01,120,SUCCESS,10000,10
